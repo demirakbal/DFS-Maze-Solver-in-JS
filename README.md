@@ -2,7 +2,7 @@
 
 Watch a maze take shape one passage at a time, then find your way from the blue square to the green goal. Randomized depth-first search (DFS) builds the maze. You solve it with the arrow keys.
 
-**[Play on JSFiddle](https://jsfiddle.net/demirakbal/1ykp46mz/)**
+**[Play the maze on GitHub Pages](https://demirakbal.github.io/DFS-Maze-Solver-in-JS/)**
 
 ## How to play
 
